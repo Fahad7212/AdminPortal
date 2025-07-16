@@ -122,7 +122,7 @@ export class signInClass {
 
 
     if (cy.get('[id="selectLanguage"] select').should('be.visible')) {
-      cy.get('[class="tooltiptext"]').should('exist').contains('Tenant configuration').click({ force: true })
+      cy.get('[class="tooltiptext"]').should('exist').contains('Configuration').click({ force: true })
     }
 
   }
