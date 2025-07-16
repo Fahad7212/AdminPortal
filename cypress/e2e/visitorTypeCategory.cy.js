@@ -12,7 +12,7 @@ function gotoVisitorCategoryPopup()
 const NameTyped = `Test Category ${faker.string.numeric()}`
 
 describe('Visitory Categpry Cases', () => {
-
+cypress/e2e/visitorTypeCategory.cy.js
 
 
     it('Visitor Type Category 001- Login and go to Add category Popup   ', () => {
