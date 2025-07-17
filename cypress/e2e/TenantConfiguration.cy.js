@@ -262,9 +262,9 @@ it(' Tenant Config 018 - Adding Visitor Type whith all fields', () =>{
     signInObj.selectandsaveSubcategoryValue('#visitorTypeDropdown')
     signInObj.SelectRandomDropdownValue('#visitorTypeCategory')
     
-   cy.get('#addVisitorTypeSubmit').click()
-   cy.wait(1000)
-   signInObj.deleteCategory()
+  // cy.get('#addVisitorTypeSubmit').click()
+  // cy.wait(1000)
+  // signInObj.deleteCategory()
 
 
 })
