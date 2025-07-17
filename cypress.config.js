@@ -17,7 +17,8 @@ module.exports = defineConfig({
     setupNodeEvents(on, config) {
       // implement node event listeners here
     },
-    baseUrl: "https://admin-test.mygatepass.com/",
+    //baseUrl: "https://admin-test.mygatepass.com/",
+    baseUrl: "https://adminv2-test.mygatepass.com/",
     chromeWebSecurity: false,
   },
 });

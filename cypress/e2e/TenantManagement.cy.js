@@ -110,7 +110,7 @@ it('Tenant Management 009- Editing Tenant ', () => {
     signInObj.SelectRandomDropdownValue('#UpdateRegionSelect')
     signInObj.SelectRandomDropdownValue('#UpdateCustomerSelect')
     signInObj.closePopup('[class = "btn btn--small btn--outline btn--transparent close-modal-button"]')
-
+    
 
 })    
 
