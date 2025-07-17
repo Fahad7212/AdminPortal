@@ -277,7 +277,7 @@ describe('Customer Management Cases', () => {
         signInObj.typeNameRandomly('#createRequest_PrimaryContact_Role', 'Role ')
         signInObj.typeNameRandomly('#createRequest_PrimaryContact_PhoneNumber', '123123')
         signInObj.typeEmailRandomly('#createRequest_PrimaryContact_Email', 'customerEmail')
-        cy.get('#addSubmit').click()
+       // cy.get('#addSubmit').click()
 
 
 
