@@ -479,7 +479,7 @@ describe('UserManagement - Cases for adding user as API', () => {
             it('UserManagement_023 - Adding New User with API Role' , () =>
             {
 
-                signInObj.GotoUserManagement()
+            signInObj.GotoUserManagement()
             cy.get('#addUserButton').click()
             cy.wait(1000)
             //userCount++
