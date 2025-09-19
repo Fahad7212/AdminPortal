@@ -18,12 +18,7 @@ describe('Customer Management Cases', () => {
         gotoCustomerManagementPopup()
     })
 
-    it('Customer Management 002- Close Popup on clicking x', () => {
-        gotoCustomerManagementPopup()
-        signInObj.closePopup('[class = "btn btn--small btn--outline btn--transparent close-modal-button"]')
-
-
-    })
+ 
 
     it('Customer Management 003 - Close popup clicking on x', () => {
 
