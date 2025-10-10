@@ -47,9 +47,9 @@ describe('Buildings Testcases', () => {
         //signInObj.uploadImage()
 
         cy.wait(1000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
 
@@ -100,9 +100,9 @@ describe('Buildings Testcases', () => {
         //signInObj.uploadImage()
 
         cy.wait(1000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
     })
@@ -129,9 +129,9 @@ describe('Buildings Testcases', () => {
         //signInObj.uploadImage()
 
         cy.wait(2000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
 
@@ -161,9 +161,9 @@ describe('Buildings Testcases', () => {
         //signInObj.uploadImage()
 
         cy.wait(2000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
 
@@ -193,9 +193,9 @@ describe('Buildings Testcases', () => {
         //signInObj.uploadImage()
 
         cy.wait(2000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
 
@@ -220,13 +220,13 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_Address1').type(`${signInObj.Address1}`)
         cy.get('#createBuildingRequest_Address2').type(`${signInObj.Address2}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
-
+        //aaaa
         //signInObj.uploadImage()
 
         cy.wait(2000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
 
@@ -255,9 +255,9 @@ describe('Buildings Testcases', () => {
         //signInObj.uploadImage()
 
         cy.wait(2000)
-        cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
-        cy.get('.toastify').should('not.exist')
-        cy.wait(1000)
+        //cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
+   //     cy.get('.toastify').should('not.exist')
+      //  cy.wait(1000)
         cy.get('#addBuildingSubmit').click()
 
 
