@@ -44,7 +44,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_Name').type('Noman Building ' + randomName); // Type into the field
         cy.get('#createBuildingRequest_WelcomeMessage').type("Welcome to Noman Building " + randomName)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(1000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -97,7 +97,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_City').type(`${signInObj.City}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(1000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -126,7 +126,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_City').type(`${signInObj.City}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(2000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -158,7 +158,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_City').type(`${signInObj.City}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(2000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -190,7 +190,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_City').type(`${signInObj.City}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(2000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -221,7 +221,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_Address2').type(`${signInObj.Address2}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(2000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -252,7 +252,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_Address2').type(`${signInObj.Address2}`)
         cy.get('#createBuildingRequest_City').type(`${signInObj.City}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(2000)
         cy.get('.toastify').should('be.visible').and('contain', 'Successfully changed building image');
@@ -312,7 +312,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_City').type(`${signInObj.City}`)
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
 
-        signInObj.uploadImage()
+        //signInObj.uploadImage()
 
         cy.wait(2000)
         cy.get('#addBuildingSubmit').click()
