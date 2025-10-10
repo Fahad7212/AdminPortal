@@ -20,6 +20,8 @@ describe('Tenant Configuration Testcases', () => {
         signInObj.clicktheCheckBox('#create_QRLocationCheckEnabled')
         signInObj.validateDistance('#create_QRLocationCheckDistanceInMeters',200)
         cy.get('#SaveConfig').click()
+        cy.wait(1000)
+        cy.get('.swal2-confirm').click()
 
 })
 
@@ -31,6 +33,8 @@ it(' Tenant Config 003 - Save Config while skipping "Id Collection"  ', () =>{
     signInObj.clicktheCheckBox('#create_QRLocationCheckEnabled')
     signInObj.validateDistance('#create_QRLocationCheckDistanceInMeters',500)
     cy.get('#SaveConfig').click()
+    cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -43,6 +47,8 @@ it(' Tenant Config 004 - Save Config while skipping "QR Location check"  ', () =
     signInObj.skipCheckbox('#create_QRLocationCheckEnabled')
     signInObj.validateDistance('#create_QRLocationCheckDistanceInMeters',500)
     cy.get('#SaveConfig').click()
+    cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -55,6 +61,8 @@ it(' Tenant Config 005 - Save Config while skipping "both checkboxes"  ', () =>{
     signInObj.skipCheckbox('#create_QRLocationCheckEnabled')
     signInObj.validateDistance('#create_QRLocationCheckDistanceInMeters',500)
     cy.get('#SaveConfig').click()
+    cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -66,6 +74,8 @@ it(' Tenant Config 006 - Save Config while skipping Acceptance distance  ', () =
     signInObj.clicktheCheckBox('#create_QRLocationCheckEnabled')
     cy.get('#create_QRLocationCheckDistanceInMeters').clear()
     cy.get('#SaveConfig').click()
+    cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -77,6 +87,8 @@ it(' Tenant Config 007 - Save Config whith negative distance value', () =>{
     signInObj.clicktheCheckBox('#create_QRLocationCheckEnabled')
     signInObj.validateDistance('#create_QRLocationCheckDistanceInMeters',-10)
     cy.get('#SaveConfig').click()
+    cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -91,6 +103,8 @@ it(' Tenant Config 008 - Save Config whith skipping first Approver', () =>{
     signInObj.SelectRandomDropdownValue('[name="SecondApprover"]')
     signInObj.SelectRandomDropdownAll('[name="ApprovalType"]')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+     cy.get('.swal2-confirm').click()
 
 })
 
@@ -106,6 +120,8 @@ it(' Tenant Config 009 - Save Config whith skipping second Approver', () =>{
     signInObj.SelectRandomDropdownValue('[name="FirstApprover"]')
     signInObj.SelectRandomDropdownAll('[name="ApprovalType"]')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -122,6 +138,8 @@ it(' Tenant Config 010 - Save Config whith skipping Enable Invitation Approval',
     signInObj.SelectRandomDropdownValue('[name="SecondApprover"]')
     signInObj.SelectRandomDropdownAll('[name="ApprovalType"]')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -138,6 +156,8 @@ it(' Tenant Config 010 - Save Config whith all the values selected', () =>{
     signInObj.SelectRandomDropdownValue('[name="SecondApprover"]')
     signInObj.SelectRandomDropdownAll('[name="ApprovalType"]')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -152,6 +172,8 @@ it(' Tenant Config 011 - Save Config whith skipping All entries notification', (
     signInObj.skipCheckbox('#create_NotifyAllEntriesEnabled')
     signInObj.SelectRandomDropdownValue('[name="NotificationRecipientUser"]')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -165,6 +187,8 @@ it(' Tenant Config 010 - Save Config whith skipping Notification recipient', () 
     cy.wait(500)
     signInObj.clicktheCheckBox('#create_NotifyAllEntriesEnabled')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
@@ -178,6 +202,8 @@ it(' Tenant Config 011 - Save Config whith selecting all values', () =>{
     signInObj.clicktheCheckBox('#create_NotifyAllEntriesEnabled')
     signInObj.SelectRandomDropdownValue('[name="NotificationRecipientUser"]')
      cy.get('#SaveConfig').click()
+     cy.wait(1000)
+    cy.get('.swal2-confirm').click()
 
 })
 
