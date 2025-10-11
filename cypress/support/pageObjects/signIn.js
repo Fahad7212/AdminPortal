@@ -84,9 +84,9 @@ export class signInClass {
   signIn() {
     cy.visit('/')
 
-    cy.get('#cookieRequest_Tenant').type('root')
+    cy.get('#cookieRequest_Tenant').type('mgp')
 
-    cy.get('#cookieRequest_Email').type('admin@email.com')
+    cy.get('#cookieRequest_Email').type('muhammad.noman@mygatepass.com')
     cy.get('#cookieRequest_Password').type('Password123!')
     cy.get('#loginSubmitButton').click()
   }
