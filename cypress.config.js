@@ -19,6 +19,8 @@ module.exports = defineConfig({
     },
     //baseUrl: "https://admin-test.mygatepass.com/",
     baseUrl: "https://adminv2-test.mygatepass.com/",
+    baseUrl: "https://mgpadminportal-ardsbzhjhvfpcxdx.uaenorth-01.azurewebsites.net/",   //Prod Temp URL
+    
     chromeWebSecurity: false,
   },
 });

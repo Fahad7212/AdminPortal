@@ -287,7 +287,7 @@ describe('Buildings Testcases', () => {
         cy.get('#createBuildingRequest_Country').type(`${signInObj.Country}`)
         cy.get('#addBuildingSubmit').click()
 
-
+        
 
 
     })
