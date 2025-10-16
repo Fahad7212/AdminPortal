@@ -6,7 +6,6 @@ function gotoCustomerManagementPopup() {
     signInObj.gotoCustomerManagement()
     cy.get('#addButton').click()
 
-
 }
 
 describe('Customer Management Cases', () => {
@@ -14,11 +13,10 @@ describe('Customer Management Cases', () => {
 
     it('Customer Management 001- Go to Customer and open popup', () => {
 
-
+        
         gotoCustomerManagementPopup()
     })
 
- 
 
     it('Customer Management 003 - Close popup clicking on x', () => {
 

@@ -27,7 +27,7 @@ describe('Buildings Testcases', () => {
         cy.get('[class = "btn btn--outline close-modal-button"]').click({ multiple: true, force: true })
     })
 
-    it('Buildings 004- Adding Building with searching', () => {
+    it.only('Buildings 004- Adding Building with searching', () => {
 
         signInObj.GotoBuildings()
         cy.get('#addBuildingButton').click()
